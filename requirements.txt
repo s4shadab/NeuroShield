@@ -1,0 +1,7 @@
+# Python 3.11, CPU build of PyTorch; versions of the run behind the manuscript tables
+torch==2.14.0
+numpy==2.4.6
+scikit-learn==1.9.1
+pandas==2.3.3
+scipy==1.17.1
+matplotlib==3.11.2

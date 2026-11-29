@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "NeuroShield: A Deep Kernel Continual Learning Framework for Zero-Day Intrusion Detection (code and result files)"
+type: software
+authors:
+  - family-names: Alam
+    given-names: Shadab
+    email: snafis@jazanu.edu.sa
+    affiliation: "Department of Computer Science, College of Engineering and Computer Science, Jazan University, Jazan, Saudi Arabia"
+license: MIT
+date-released: 2026-11-29

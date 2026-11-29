@@ -1,0 +1,135 @@
+{
+ "features": [
+  "dur",
+  "proto",
+  "service",
+  "state",
+  "spkts",
+  "dpkts",
+  "sbytes",
+  "dbytes",
+  "rate",
+  "sttl",
+  "dttl",
+  "sload",
+  "dload",
+  "sloss",
+  "dloss",
+  "sinpkt",
+  "dinpkt",
+  "sjit",
+  "djit",
+  "swin",
+  "stcpb",
+  "dtcpb",
+  "dwin",
+  "tcprtt",
+  "synack",
+  "ackdat",
+  "smean",
+  "dmean",
+  "trans_depth",
+  "response_body_len",
+  "is_ftp_login",
+  "is_sm_ips_ports"
+ ],
+ "classes": [
+  "Normal",
+  "Analysis",
+  "Backdoor",
+  "DoS",
+  "Exploits",
+  "Fuzzers",
+  "Generic",
+  "Reconnaissance",
+  "Shellcode",
+  "Worms"
+ ],
+ "cat_idx": [
+  1,
+  2,
+  3
+ ],
+ "audit": {
+  "rows_training": 175341,
+  "label_mismatch_training": 0,
+  "rows_testing": 82332,
+  "label_mismatch_testing": 0,
+  "train_rows_seen_in_test": 66410,
+  "rows_conflicting_label": 26613,
+  "rows_duplicate_tuple": 31991,
+  "rows_final": 132659,
+  "counts_by_class_role": {
+   "Normal": [
+    7056,
+    7088,
+    32853,
+    15457,
+    15321
+   ],
+   "Analysis": [
+    50,
+    55,
+    270,
+    31,
+    27
+   ],
+   "Backdoor": [
+    37,
+    42,
+    214,
+    33,
+    24
+   ],
+   "DoS": [
+    354,
+    384,
+    1663,
+    606,
+    552
+   ],
+   "Exploits": [
+    2680,
+    2762,
+    12803,
+    3556,
+    3465
+   ],
+   "Fuzzers": [
+    1780,
+    1790,
+    8502,
+    1920,
+    1903
+   ],
+   "Generic": [
+    94,
+    79,
+    358,
+    355,
+    322
+   ],
+   "Reconnaissance": [
+    705,
+    751,
+    3575,
+    929,
+    966
+   ],
+   "Shellcode": [
+    105,
+    126,
+    523,
+    160,
+    183
+   ],
+   "Worms": [
+    16,
+    25,
+    67,
+    23,
+    19
+   ]
+  }
+ }
+}
